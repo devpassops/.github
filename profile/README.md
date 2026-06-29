@@ -1,6 +1,5 @@
 # devpassops 组织介绍
-
-**文档版本**：v1.0   
+ 
 **组织名称**：devpassops（持续交付运维）  
 **GitHub 地址**：https://github.com/devpassops  
 
